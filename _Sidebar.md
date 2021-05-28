@@ -1,3 +1,3 @@
-- Home
+- [Home](https://github.com/Light-Labs/ryder-cli-proto/wiki)
 - Debugging
 - Developing
